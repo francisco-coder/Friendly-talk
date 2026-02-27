@@ -1,0 +1,5 @@
+{
+  "name": "Friendly Talk",
+  "description": "AI-powered platform to practice English through immersive conversations and real-time feedback.",
+  "requestFramePermissions": ["microphone"]
+}
